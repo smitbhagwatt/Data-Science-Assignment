@@ -1,0 +1,26 @@
+# Data
+data/
+*.csv
+*.parquet
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Environment
+.env
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Report outputs
+*.html
+!report/*.html

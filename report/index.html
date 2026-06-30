@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Trend Forecasting & Analysis — Report</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            min-height: 100vh; color: #e0e0e0;
+            display: flex; flex-direction: column; align-items: center;
+            padding: 40px 20px;
+        }
+        h1 {
+            font-size: 2.2em; margin-bottom: 8px;
+            background: linear-gradient(90deg, #00d2ff, #3a7bd5);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+        }
+        .subtitle { color: #aaa; font-size: 1.1em; margin-bottom: 40px; }
+        .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; max-width: 1000px; width: 100%; }
+        .card {
+            background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px; padding: 28px; transition: all 0.3s ease;
+            text-decoration: none; color: inherit;
+        }
+        .card:hover { background: rgba(255,255,255,0.12); transform: translateY(-4px); border-color: #3a7bd5; }
+        .card h2 { font-size: 1.2em; color: #fff; margin-bottom: 8px; }
+        .card p { color: #aaa; font-size: 0.95em; line-height: 1.5; }
+        .card .badge { display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: 0.8em; margin-top: 12px; }
+        .badge-clean { background: #27ae6020; color: #2ecc71; border: 1px solid #27ae6040; }
+        .badge-eda { background: #3498db20; color: #3498db; border: 1px solid #3498db40; }
+        .badge-anomaly { background: #e74c3c20; color: #e74c3c; border: 1px solid #e74c3c40; }
+        .badge-forecast { background: #f39c1220; color: #f39c12; border: 1px solid #f39c1240; }
+        .badge-spatial { background: #9b59b620; color: #9b59b6; border: 1px solid #9b59b640; }
+        footer { margin-top: 50px; color: #666; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <h1>🌦️ Weather Trend Forecasting & Analysis</h1>
+    <p class="subtitle">PM Accelerator Internship Assessment — Data Science Track</p>
+    <div class="cards">
+        <a class="card" href="01_data_cleaning.html">
+            <h2>📋 1. Data Cleaning & Preprocessing</h2>
+            <p>Data audit, null handling, outlier capping (IQR), type corrections, and feature engineering (season, heat index, wind chill).</p>
+            <span class="badge badge-clean">Preprocessing</span>
+        </a>
+        <a class="card" href="02_eda.html">
+            <h2>📊 2. Exploratory Data Analysis</h2>
+            <p>10+ visualizations — temperature distributions, correlation heatmaps, seasonal trends, wind roses, air quality analysis.</p>
+            <span class="badge badge-eda">Visualization</span>
+        </a>
+        <a class="card" href="03_anomaly_detection.html">
+            <h2>🔍 3. Anomaly Detection</h2>
+            <p>IsolationForest, Z-score, DBSCAN clustering, rolling statistics, and seasonal decomposition for climate trend analysis.</p>
+            <span class="badge badge-anomaly">ML / Detection</span>
+        </a>
+        <a class="card" href="04_forecasting_models.html">
+            <h2>📈 4. Forecasting Models</h2>
+            <p>SARIMA, Prophet, XGBoost + Weighted Ensemble with SHAP feature importance. Best model: XGBoost (MAE=2.22°C).</p>
+            <span class="badge badge-forecast">Forecasting</span>
+        </a>
+        <a class="card" href="05_spatial_climate.html">
+            <h2>🗺️ 5. Spatial & Climate Analysis</h2>
+            <p>Interactive Folium maps, KMeans weather clustering, Köppen-inspired climate zones, PM2.5 heatmaps.</p>
+            <span class="badge badge-spatial">Geospatial</span>
+        </a>
+    </div>
+    <footer>Built with ❤️ by Smit | MIT-WPU ECE-AIML, Batch 2023–27</footer>
+</body>
+</html>
